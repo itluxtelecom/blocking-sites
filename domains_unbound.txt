@@ -70706,3 +70706,4 @@ local-zone: "slotoro875.bet" always_nxdomain
 local-zone: "stake3084.com" always_nxdomain
 local-zone: "stake4040.com" always_nxdomain
 local-zone: "verdecasino107.com" always_nxdomain
+local-zone: "185.205.69.213" always_nxdomain
