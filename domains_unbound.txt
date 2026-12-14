@@ -70726,3 +70726,10 @@ local-zone: "svittsyharok.online" always_nxdomain
 local-zone: "alkaukr.pro" always_nxdomain
 local-zone: "vodkamarketua.site" always_nxdomain
 local-zone: "pshenychna1.shop" always_nxdomain
+local-zone: "poker247-bet.com" always_nxdomain
+local-zone: "one-vv8346.com" always_nxdomain
+local-zone: "jb24.pro" always_nxdomain
+local-zone: "lucky111.live" always_nxdomain
+local-zone: "one-vv2041.com" always_nxdomain
+local-zone: "one-vv9461.com" always_nxdomain
+local-zone: "wilder22.win" always_nxdomain
