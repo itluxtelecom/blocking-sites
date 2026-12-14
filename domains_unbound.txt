@@ -73227,3 +73227,4 @@ local-zone: "vulkancasino.biz.ua" always_nxdomain
 local-zone: "winboss.biz.ua" always_nxdomain
 local-zone: "777-1.pp.ua" always_nxdomain
 local-zone: "bonus-start.pp.ua" always_nxdomain
+local-zone: "24parik-bet.top" always_nxdomain
