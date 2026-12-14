@@ -70733,3 +70733,12 @@ local-zone: "lucky111.live" always_nxdomain
 local-zone: "one-vv2041.com" always_nxdomain
 local-zone: "one-vv9461.com" always_nxdomain
 local-zone: "wilder22.win" always_nxdomain
+local-zone: "one-vv4404.com" always_nxdomain
+local-zone: "greatslots.com" always_nxdomain
+local-zone: "fav365ua-online.net" always_nxdomain
+local-zone: "elexbet1379.com" always_nxdomain
+local-zone: "one-vv3355.com" always_nxdomain
+local-zone: "one-vv2920.com" always_nxdomain
+local-zone: "one-vv8541.com" always_nxdomain
+local-zone: "top1match-1.com" always_nxdomain
+local-zone: "allwin-kasino.net" always_nxdomain
