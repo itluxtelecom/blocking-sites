@@ -73226,3 +73226,8 @@ local-zone: "winboss.biz.ua" always_nxdomain
 local-zone: "777-1.pp.ua" always_nxdomain
 local-zone: "bonus-start.pp.ua" always_nxdomain
 local-zone: "24parik-bet.top" always_nxdomain
+local-zone: "www.arina-books.com.ua" always_nxdomain
+local-zone: "bookvarka.com" always_nxdomain
+local-zone: "fishbook.com.ua" always_nxdomain
+local-zone: "georgesbooks.com.ua" always_nxdomain
+local-zone: "chytatytsemodno.com" always_nxdomain

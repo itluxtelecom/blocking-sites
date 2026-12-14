@@ -73226,3 +73226,8 @@
 0.0.0.0 777-1.pp.ua
 0.0.0.0 bonus-start.pp.ua
 0.0.0.0 24parik-bet.top
+0.0.0.0 www.arina-books.com.ua
+0.0.0.0 bookvarka.com
+0.0.0.0 fishbook.com.ua
+0.0.0.0 georgesbooks.com.ua
+0.0.0.0 chytatytsemodno.com
