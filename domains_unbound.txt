@@ -73232,3 +73232,4 @@ local-zone: "fishbook.com.ua" always_nxdomain
 local-zone: "georgesbooks.com.ua" always_nxdomain
 local-zone: "chytatytsemodno.com" always_nxdomain
 local-zone: "anc.ua" always_nxdomain
+local-zone: "iprop-ua.com" always_nxdomain

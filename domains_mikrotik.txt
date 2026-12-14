@@ -73232,3 +73232,4 @@
 0.0.0.0 georgesbooks.com.ua
 0.0.0.0 chytatytsemodno.com
 0.0.0.0 anc.ua
+0.0.0.0 iprop-ua.com
