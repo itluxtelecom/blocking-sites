@@ -70709,7 +70709,6 @@ local-zone: "verdecasino107.com" always_nxdomain
 local-zone: "185.205.69.213" always_nxdomain
 local-zone: "alkotrafik.org.ua" always_nxdomain
 local-zone: "96-luxe.com.ua" always_nxdomain
-local-zone: "pn.com.ua" always_nxdomain
 local-zone: "sp96-optavechek.com.ua" always_nxdomain
 local-zone: "elitalco.net" always_nxdomain
 local-zone: "alko-shop-drinks.net" always_nxdomain

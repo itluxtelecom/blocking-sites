@@ -70709,7 +70709,6 @@
 0.0.0.0 185.205.69.213
 0.0.0.0 alkotrafik.org.ua
 0.0.0.0 96-luxe.com.ua
-0.0.0.0 pn.com.ua
 0.0.0.0 sp96-optavechek.com.ua
 0.0.0.0 elitalco.net
 0.0.0.0 alko-shop-drinks.net
