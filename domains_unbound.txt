@@ -71311,3 +71311,5 @@ local-zone: "slotoro581.bet" always_nxdomain
 local-zone: "slotoro641.bet" always_nxdomain
 local-zone: "slotoro73.bet" always_nxdomain
 local-zone: "slotoro87.bet" always_nxdomain
+local-zone: "luckycoin672.live" always_nxdomain
+local-zone: "checkout1.globalnetworking.io" always_nxdomain
