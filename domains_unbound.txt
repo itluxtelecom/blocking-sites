@@ -48645,7 +48645,6 @@ local-zone: "simferopol.bezformata.com" always_nxdomain
 local-zone: "melitopol.bezformata.com" always_nxdomain
 local-zone: "dnr.sckk.info" always_nxdomain
 local-zone: "raskolam-net.info" always_nxdomain
-local-zone: "antikor.ua" always_nxdomain
 local-zone: "lugansk.bezformata.com" always_nxdomain
 local-zone: "antispiegel.ru" always_nxdomain
 local-zone: "alles-schallundrauch.blogspot.com" always_nxdomain

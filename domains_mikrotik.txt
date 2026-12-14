@@ -48645,7 +48645,6 @@
 0.0.0.0 melitopol.bezformata.com
 0.0.0.0 dnr.sckk.info
 0.0.0.0 raskolam-net.info
-0.0.0.0 antikor.ua
 0.0.0.0 lugansk.bezformata.com
 0.0.0.0 antispiegel.ru
 0.0.0.0 alles-schallundrauch.blogspot.com
