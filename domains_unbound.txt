@@ -70633,3 +70633,7 @@ local-zone: "vv-one848.life" always_nxdomain
 local-zone: "vv-one919.life" always_nxdomain
 local-zone: "zooma7.casino" always_nxdomain
 local-zone: "zooma8.casino" always_nxdomain
+local-zone: "bookstore.org.ua" always_nxdomain
+local-zone: "clondike.com.ua" always_nxdomain
+local-zone: "burchbook.com.ua" always_nxdomain
+local-zone: "ezoterikiev.com.ua" always_nxdomain

@@ -70633,3 +70633,7 @@
 0.0.0.0 vv-one919.life
 0.0.0.0 zooma7.casino
 0.0.0.0 zooma8.casino
+0.0.0.0 bookstore.org.ua
+0.0.0.0 clondike.com.ua
+0.0.0.0 burchbook.com.ua
+0.0.0.0 ezoterikiev.com.ua
