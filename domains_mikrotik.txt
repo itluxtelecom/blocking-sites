@@ -70637,3 +70637,5 @@
 0.0.0.0 clondike.com.ua
 0.0.0.0 burchbook.com.ua
 0.0.0.0 ezoterikiev.com.ua
+0.0.0.0 one-vv793.com
+0.0.0.0 poker-bets.org

@@ -70637,3 +70637,5 @@ local-zone: "bookstore.org.ua" always_nxdomain
 local-zone: "clondike.com.ua" always_nxdomain
 local-zone: "burchbook.com.ua" always_nxdomain
 local-zone: "ezoterikiev.com.ua" always_nxdomain
+local-zone: "one-vv793.com" always_nxdomain
+local-zone: "poker-bets.org" always_nxdomain
