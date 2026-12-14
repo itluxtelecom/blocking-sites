@@ -83324,3 +83324,5 @@ local-zone: "zoomacasino-peq.buzz" always_nxdomain
 local-zone: "zoomacasinos.top" always_nxdomain
 local-zone: "zoomakasino.top" always_nxdomain
 local-zone: "zoomaslots777login.top" always_nxdomain
+local-zone: "news.lykholit.org" always_nxdomain
+local-zone: "lykholit.org" always_nxdomain
