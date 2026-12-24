@@ -87092,3 +87092,4 @@ local-zone: "zooma-casino.today" always_nxdomain
 local-zone: "zooma-club.site" always_nxdomain
 local-zone: "zooma-online.ru" always_nxdomain
 local-zone: "zoomaplay.link" always_nxdomain
+local-zone: "kraken-gur.live" always_nxdomain

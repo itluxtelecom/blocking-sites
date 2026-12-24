@@ -87092,3 +87092,4 @@
 0.0.0.0 zooma-club.site
 0.0.0.0 zooma-online.ru
 0.0.0.0 zoomaplay.link
+0.0.0.0 kraken-gur.live
