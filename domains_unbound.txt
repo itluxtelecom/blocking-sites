@@ -83326,3 +83326,16 @@ local-zone: "zoomakasino.top" always_nxdomain
 local-zone: "zoomaslots777login.top" always_nxdomain
 local-zone: "news.lykholit.org" always_nxdomain
 local-zone: "lykholit.org" always_nxdomain
+local-zone: "bets4.com.ua" always_nxdomain
+local-zone: "checkout2.globalnetworking.io" always_nxdomain
+local-zone: "pay.nfpay.io" always_nxdomain
+local-zone: "payframe.io" always_nxdomain
+local-zone: "region1c-lazy-offerings.com" always_nxdomain
+local-zone: "joyfulpurchase.xyz" always_nxdomain
+local-zone: "sandiaroja.uk" always_nxdomain
+local-zone: "checkout.skypayra.com" always_nxdomain
+local-zone: "psectunnel.xyz" always_nxdomain
+local-zone: "relayo.site" always_nxdomain
+local-zone: "payment.checkoutdirect.net" always_nxdomain
+local-zone: "mansikka.uk" always_nxdomain
+local-zone: "pay.thepayments.io" always_nxdomain
