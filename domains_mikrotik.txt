@@ -98067,3 +98067,4 @@
 0.0.0.0 w-one664.com
 0.0.0.0 w-one913.com
 0.0.0.0 w-one940.com
+0.0.0.0 marxistua.com

@@ -98067,3 +98067,4 @@ local-zone: "w-one633.com" always_nxdomain
 local-zone: "w-one664.com" always_nxdomain
 local-zone: "w-one913.com" always_nxdomain
 local-zone: "w-one940.com" always_nxdomain
+local-zone: "marxistua.com" always_nxdomain
